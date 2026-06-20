@@ -144,16 +144,14 @@
     <ClInclude Include="Vet.h" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="1.cpp" />
+    <ClCompile Include="bonus_main.cpp" />
     <ClCompile Include="Appointment.cpp" />
     <ClCompile Include="Bird.cpp" />
     <ClCompile Include="Cat.cpp" />
     <ClCompile Include="DaycareBooking.cpp" />
     <ClCompile Include="DaycareManager.cpp" />
     <ClCompile Include="Dog.cpp" />
-    <ClCompile Include="bonus_main 2.cpp" />
     <ClCompile Include="Main.cpp" />
-    <ClCompile Include="bonus_main.cpp" />
     <ClCompile Include="MedicalRecord.cpp" />
     <ClCompile Include="MicrochipRecord.cpp" />
     <ClCompile Include="Mystr.cpp" />
@@ -164,6 +162,9 @@
     <ClCompile Include="SurgeryRecord.cpp" />
     <ClCompile Include="VaccinationRecord.cpp" />
     <ClCompile Include="Vet.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".gitignore" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

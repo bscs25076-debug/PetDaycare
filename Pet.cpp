@@ -56,3 +56,6 @@ int Pet::getAge() const {
 double Pet::getWeight() const {
     return weight;
 }
+void Pet::fetch() {}
+void Pet::purr() {}
+void Pet::fly() {}

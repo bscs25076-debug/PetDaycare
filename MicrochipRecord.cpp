@@ -13,7 +13,7 @@ void MicrochipRecord::getSummary() const {
     cout << "      Record ID  : #" << record_Id << "\n";
     cout << "      Pet ID     : " << pet_Id << "\n";
     cout << "      Date       : " << date << "\n";
-    cout << "      Approved By: Dr. " << approved_By << "\n";
+    cout << "      Approved By:  " << approved_By << "\n";
     cout << "      Chip ID    : " << chip_Id << "\n";
     cout << "      Implanted At: " << location << "\n";
    

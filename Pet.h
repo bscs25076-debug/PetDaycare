@@ -29,6 +29,9 @@ public:
     int getOwnerId() const;
     int getAge() const;
     double getWeight() const;
+    virtual void fetch();
+    virtual void purr();
+    virtual void fly();
 };
 
 #endif

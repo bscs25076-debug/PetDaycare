@@ -33,10 +33,61 @@ void printMenu()
     cout << "    8.  View Pet Records                            \n";
     cout << "    9.  List Available Vets                         \n";
     cout << "    10. Daily Report                                \n";
-    cout << "    11. Exit                                        \n";
+    cout << "    11. View pet profile                              \n";
+    cout << "    12. Exit                                        \n";
     cout << " #####################################################\n";
     cout << "  Enter your choice: ";
 }
+
+
+
+
+
+
+static void showPetProfile(DaycareManager& manager)
+{
+    cout << "\n  -- View Pet Profile --\n";
+    printLine();
+    cout << "  Enter Pet ID : ";
+    int petId;
+    cin >> petId;
+    clearInput();
+
+    Pet* p = manager.findPet(petId);
+    if (!p)
+    {
+        cout << "\n No pet found with ID " << petId << ".\n";
+        return;
+    }
+
+    printLine();
+    cout << "  Name     : " << p->getName() << "\n";
+    cout << "  Pet ID   : " << p->getPetId() << "\n";
+    cout << "  Owner ID : " << p->getOwnerId() << "\n";
+    cout << "  Age      : " << p->getAge() << " years\n";
+    cout << "  Weight   : " << p->getWeight() << " kg\n";
+
+    cout << " SOUND  " << endl;
+    p->makeSound();
+
+    cout << "DIET  " << endl;
+    p->getDietPlan();
+
+    p->fetch();       
+    p->purr();      
+    p->fly();       
+    cout << " RECORDS  " << endl;
+    p->printAllRecords();
+   
+
+
+    printLine();
+}
+
+
+
+
+
 int main() {
     DaycareManager manger;
 
@@ -257,9 +308,14 @@ int main() {
             manger.dailyReport();
             break;
         }
-        case 11:
+        case 12:
         {
             cout << "Exiting...\n";
+            break;
+        }
+        case 11:
+        {
+            showPetProfile(manger);
             break;
         }
         default:
@@ -267,7 +323,7 @@ int main() {
             cout << "Invalid choice.\n";
         }
        }
-    } while (choice != 11);
+    } while (choice != 12);
 
     return 0;
 }
